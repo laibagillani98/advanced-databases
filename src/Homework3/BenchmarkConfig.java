@@ -27,7 +27,7 @@ public final class BenchmarkConfig {
     public final String csv;            // CSV file, "none" = off
 
     private BenchmarkConfig() {
-        threadList = parseList(System.getProperty("threads", "1,2,1,2"));
+        threadList = parseList(System.getProperty("threads", "4"));
         String bl = System.getProperty("backlog");
         backlogList = bl == null ? null : parseList(bl);
         boolean sweep = threadList.length > 1 || (backlogList != null && backlogList.length > 1);
